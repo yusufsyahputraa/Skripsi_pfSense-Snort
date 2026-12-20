@@ -1,6 +1,6 @@
 # Skripsi-pfSense-Snort
 
-Repositori skrip pengujian dan audit performa untuk skripsi:
+Repositori skrip pengujian, audit performa, serta bukti tangkapan paket (`.pcap`) dan log peringatan Snort untuk skripsi:
 
 > **Analisis Performa IPS Snort Terintegrasi pfSense untuk Mitigasi Serangan DoS Berbasis HTTP Flood terhadap Nginx**  
 > Muhammad Yusuf Syahputra (NIM `2311102441213`)  
@@ -11,10 +11,26 @@ Repositori skrip pengujian dan audit performa untuk skripsi:
 
 | Berkas | Fungsi |
 | :--- | :--- |
-| `README.md` | Dokumentasi repositori, lingkungan uji, dan panduan menjalankan skrip. |
+| `README.md` | Dokumentasi repositori, lingkungan uji, dan panduan membuka seluruh berkas. |
 | `uji_10sesi.sh` | Skrip otomasi pengujian 10 sesi seragam untuk kondisi **K1** (Tanpa IPS), **K2** (Snort Mode Deteksi), dan **K3** (Snort Mode Pemblokiran). |
 | `log_serangan.lua` | Skrip Lua pendamping `wrk` untuk menyisipkan header `X-Req-ID` dan mencatat setiap permintaan serangan HTTP flood beresolusi mikrodetik (`gettimeofday`). |
 | `hitung_7parameter.py` | Skrip audit *per-request* untuk mencocokkan log klien dengan hasil *confusion matrix* serta menghitung 7 parameter evaluasi performa pada kondisi **K2** dan **K3**. |
+| `ringkasan_pcap_K2_K3.txt` | Pratinjau teks (dapat langsung dibaca di GitHub) berisi statistik dan cuplikan paket awal dari `.pcap` K2 dan K3. |
+| `alert_K2_sampel.txt` | Pratinjau teks (100 baris awal & 20 baris akhir) dari 12.005 peringatan Snort kondisi K2. |
+| `alert_K3_sampel.txt` | Pratinjau teks (100 baris awal & 20 baris akhir) dari 8.600 peringatan Snort kondisi K3. |
+| `K2 packetcapture-em0-20261123220310.pcap` | Bukti tangkapan paket mentah antarmuka `em0` kondisi K2 (55.990 paket; 19.811 paket serangan ke port 80). |
+| `K3 packetcapture-em0-20261123223156.pcap` | Bukti tangkapan paket mentah antarmuka `em0` kondisi K3 (52.502 paket; 21.237 paket serangan ke port 80). |
+| `K2 snort_logs_2026-11-23-22-18-16_em0.tar.gz` | Arsip penuh log `alert` Snort kondisi K2 (12.005 baris peringatan). |
+| `K3 snort_logs_2026-11-23-22-48-23_em0.tar.gz` | Arsip penuh log `alert` Snort kondisi K3 (8.600 baris peringatan). |
+
+## Cara Membuka Berkas `.pcap` dan `.tar.gz`
+
+GitHub tidak menampilkan pratinjau langsung di browser untuk berkas biner (`.pcap`) maupun arsip terkompresi (`.tar.gz`).
+
+- **Untuk melihat ringkasan langsung di browser GitHub:** buka [`ringkasan_pcap_K2_K3.txt`](ringkasan_pcap_K2_K3.txt), [`alert_K2_sampel.txt`](alert_K2_sampel.txt), dan [`alert_K3_sampel.txt`](alert_K3_sampel.txt).
+- **Untuk memverifikasi berkas mentah secara penuh:** klik berkas `.pcap` atau `.tar.gz`, pilih **View raw** / **Download raw file**, lalu:
+  - Buka berkas `.pcap` menggunakan **Wireshark** (gunakan filter `ip.src == 192.168.10.10 && tcp.dstport == 80`).
+  - Ekstrak berkas `.tar.gz` (Windows Explorer, 7-Zip, WinRAR, atau `tar -xzf`) untuk membaca berkas teks `alert` di dalamnya.
 
 ## Lingkungan Pengujian
 
@@ -27,7 +43,7 @@ Repositori skrip pengujian dan audit performa untuk skripsi:
   - IP Klien Sah (Alias): `192.168.10.20/24`
 - **Aturan Kustom Snort (SID `1:1000001`):** `detection_filter: track by_src, count 200, seconds 5` (dengan *Pass List* khusus `PassList_Skripsi` dan *suppression* `gen_id 119, sig_id 34` serta `gen_id 120, sig_id 3`).
 
-## Cara Menjalankan
+## Cara Menjalankan Skrip
 
 1. Salin seluruh skrip ke direktori `~/hasil_skripsi/` di mesin Kali Linux dan beri izin eksekusi:
    ```bash
