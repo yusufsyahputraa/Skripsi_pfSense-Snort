@@ -1,0 +1,133 @@
+================================================================================
+SAMPEL LOG ALERT SNORT — KONDISI K2 (MODE DETEKSI)
+Arsip Sumber : K2 snort_logs_2026-11-23-22-18-16_em0.tar.gz
+Total Baris  : 12,005 baris peringatan (SID 1:1000001:2)
+Pasangan IP  : 100% 192.168.10.10 -> 192.168.20.10:80 (False Positive = 0)
+Catatan      : Untuk log penuh, unduh arsip .tar.gz lalu ekstrak file 'alert'.
+================================================================================
+
+--- 100 BARIS PERTAMA ---
+11/23/26-22:03:14.100176 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,47452,192.168.20.10,80,15322,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.100662 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,47462,192.168.20.10,80,47554,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.106201 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46806,192.168.20.10,80,23178,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.106697 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,47470,192.168.20.10,80,52078,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.107187 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,47480,192.168.20.10,80,4056,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.108366 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,47490,192.168.20.10,80,41209,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.099130 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,47424,192.168.20.10,80,44918,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.099673 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,47440,192.168.20.10,80,53717,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.124860 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,47496,192.168.20.10,80,43685,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.126533 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,47510,192.168.20.10,80,12727,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.128495 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,47522,192.168.20.10,80,27476,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.129001 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,47538,192.168.20.10,80,13198,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.130493 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46692,192.168.20.10,80,22841,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.131428 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46696,192.168.20.10,80,2801,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.131918 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46684,192.168.20.10,80,12835,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.132412 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46712,192.168.20.10,80,4118,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.133394 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46822,192.168.20.10,80,59190,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.133894 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46720,192.168.20.10,80,48609,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.134864 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46832,192.168.20.10,80,64066,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.149373 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46712,192.168.20.10,80,4119,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.149896 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46720,192.168.20.10,80,48610,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.150391 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46722,192.168.20.10,80,10441,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.150886 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46738,192.168.20.10,80,61721,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.152032 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46750,192.168.20.10,80,57169,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.153023 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46764,192.168.20.10,80,16382,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.153515 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46842,192.168.20.10,80,44825,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.154040 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46772,192.168.20.10,80,26801,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.154543 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46778,192.168.20.10,80,38169,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.155055 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46784,192.168.20.10,80,52946,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.155546 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46790,192.168.20.10,80,31898,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.181665 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46848,192.168.20.10,80,47553,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.182172 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46806,192.168.20.10,80,23179,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.182670 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46692,192.168.20.10,80,22842,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.203603 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46696,192.168.20.10,80,2802,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.215235 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46684,192.168.20.10,80,12836,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.226771 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46822,192.168.20.10,80,59191,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.227418 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46832,192.168.20.10,80,64067,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.245200 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46858,192.168.20.10,80,31232,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.245685 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46712,192.168.20.10,80,4120,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.264593 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46720,192.168.20.10,80,48611,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.267432 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46722,192.168.20.10,80,10442,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.283037 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46738,192.168.20.10,80,61722,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.284788 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46750,192.168.20.10,80,57170,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.299037 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46764,192.168.20.10,80,16383,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.300302 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46842,192.168.20.10,80,44826,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.322655 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46772,192.168.20.10,80,26802,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.326964 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46778,192.168.20.10,80,38170,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.328227 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46784,192.168.20.10,80,52947,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.328831 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46790,192.168.20.10,80,31899,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.352011 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46848,192.168.20.10,80,47554,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.354463 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46806,192.168.20.10,80,23180,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.354946 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46692,192.168.20.10,80,22843,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.355423 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46696,192.168.20.10,80,2803,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.355925 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46684,192.168.20.10,80,12837,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.369513 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46874,192.168.20.10,80,32357,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.370010 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46822,192.168.20.10,80,59192,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.370491 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46832,192.168.20.10,80,64068,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.392629 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46858,192.168.20.10,80,31233,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.393272 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46712,192.168.20.10,80,4121,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.407326 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46720,192.168.20.10,80,48612,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.409143 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46722,192.168.20.10,80,10443,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.424332 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46738,192.168.20.10,80,61723,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.424840 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46750,192.168.20.10,80,57171,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.425368 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46764,192.168.20.10,80,16384,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.425861 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46842,192.168.20.10,80,44827,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.443693 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46772,192.168.20.10,80,26803,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.444372 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46778,192.168.20.10,80,38171,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.459137 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46784,192.168.20.10,80,52948,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.459629 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46790,192.168.20.10,80,31900,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.464412 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46882,192.168.20.10,80,17196,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.495256 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46848,192.168.20.10,80,47555,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.495938 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46806,192.168.20.10,80,23181,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.497224 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46692,192.168.20.10,80,22844,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.498604 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46696,192.168.20.10,80,2804,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.499264 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46684,192.168.20.10,80,12838,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.499928 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46874,192.168.20.10,80,32358,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.523429 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46822,192.168.20.10,80,59193,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.524056 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46832,192.168.20.10,80,64069,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.524549 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46858,192.168.20.10,80,31234,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.544149 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46712,192.168.20.10,80,4122,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.546515 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46720,192.168.20.10,80,48613,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.547019 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46722,192.168.20.10,80,10444,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.569586 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46738,192.168.20.10,80,61724,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.570249 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46750,192.168.20.10,80,57172,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.570758 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46764,192.168.20.10,80,16385,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.571446 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46842,192.168.20.10,80,44828,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.571951 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46772,192.168.20.10,80,26804,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.593530 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46778,192.168.20.10,80,38172,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.595782 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46898,192.168.20.10,80,33210,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.596279 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46784,192.168.20.10,80,52949,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.596765 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46790,192.168.20.10,80,31901,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.614338 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46882,192.168.20.10,80,17197,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.614884 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46848,192.168.20.10,80,47556,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.615372 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46806,192.168.20.10,80,23182,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.616514 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46692,192.168.20.10,80,22845,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.635587 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46696,192.168.20.10,80,2805,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.636353 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46684,192.168.20.10,80,12839,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.636953 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46874,192.168.20.10,80,32359,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.657273 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46822,192.168.20.10,80,59194,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:03:14.660429 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,46832,192.168.20.10,80,64070,Attempted Denial of Service,2,alert,Allow
+
+... (11,885 baris di antaranya tersimpan lengkap di dalam K2 snort_logs_2026-11-23-22-18-16_em0.tar.gz) ...
+
+--- 20 BARIS TERAKHIR ---
+11/23/26-22:17:04.430514 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,60406,192.168.20.10,80,33138,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:17:04.436756 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,60420,192.168.20.10,80,23323,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:17:04.465973 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,60582,192.168.20.10,80,22220,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:17:04.469257 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,60630,192.168.20.10,80,25012,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:17:04.469966 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,60768,192.168.20.10,80,26293,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:17:04.470559 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,60452,192.168.20.10,80,21869,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:17:04.471074 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,60568,192.168.20.10,80,62685,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:17:04.471625 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,60424,192.168.20.10,80,38655,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:17:04.472117 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,60498,192.168.20.10,80,31605,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:17:04.491908 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,60436,192.168.20.10,80,62301,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:17:04.493441 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,60700,192.168.20.10,80,809,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:17:04.511224 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,60698,192.168.20.10,80,53310,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:17:04.527241 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,60760,192.168.20.10,80,4684,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:17:04.529636 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,60220,192.168.20.10,80,31744,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:17:04.531845 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,60692,192.168.20.10,80,59362,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:17:04.546324 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,60464,192.168.20.10,80,23576,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:17:04.549543 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,60468,192.168.20.10,80,28535,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:17:04.563720 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,60624,192.168.20.10,80,30799,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:17:04.565122 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,60480,192.168.20.10,80,10657,Attempted Denial of Service,2,alert,Allow
+11/23/26-22:17:04.565652 ,1,1000001,2,"HTTP flood dari satu IP sumber",TCP,192.168.10.10,60238,192.168.20.10,80,35676,Attempted Denial of Service,2,alert,Allow
